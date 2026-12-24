@@ -6,7 +6,7 @@ A design concept for the YalaMart online store in Kathmandu, Nepal. This is a pr
 
 ## View it
 
-- Online: [open the demo](https://claude.ai/artifact/PtyDBje89dj16Wm8XbJWYj)
+- Online: [open the demo](https://yalamart-demo.vercel.app)
 - On your computer: choose **Code**, then **Download ZIP**, unzip it, and open `index.html` in a browser. There is nothing to install.
 
 ## What it includes
